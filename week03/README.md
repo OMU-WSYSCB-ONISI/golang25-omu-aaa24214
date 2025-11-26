@@ -45,7 +45,7 @@
 1. プログラムを実行（上記の方法）
 2. `Ctrl+Shift+P`（Mac: `Cmd+Shift+P`）でコマンドパレット
 3. 「**simple browser**」と入力
-4. 「**Simple Browser: Show**」を選択  
+4. 「**Simple Browser: Show**」を選択
 5. `http://localhost:8080` と入力してEnter
 6. 右側にブラウザ画面が表示される
 
